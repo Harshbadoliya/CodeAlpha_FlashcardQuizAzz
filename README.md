@@ -66,20 +66,6 @@ Flashcard Quiz App is designed to enhance learning through interactive flashcard
 
 ---
 
-## **Screenshots**
-*(Replace with your actual screenshots)*  
-
-**Flashcard View:**  
-![Flashcard](WhatsApp Image 2025-10-12 at 6.42.46 PM (1).jpeg)  
-
-**Add/Edit Flashcard Dialog:**  
-![Add Flashcard](screenshots/add_flashcard.png)  
-
-**Navigation:**  
-![Navigation](screenshots/navigation.png)  
-
----
-
 ## **Future Improvements**
 - Add **categories or subjects** for flashcards.  
 - Implement **quiz mode** to test users.  
