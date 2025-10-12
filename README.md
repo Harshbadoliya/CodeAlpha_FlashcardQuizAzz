@@ -70,7 +70,7 @@ Flashcard Quiz App is designed to enhance learning through interactive flashcard
 *(Replace with your actual screenshots)*  
 
 **Flashcard View:**  
-![Flashcard](screenshots/flashcard_view.png)  
+![Flashcard](WhatsApp Image 2025-10-12 at 6.42.46 PM (1).jpeg)  
 
 **Add/Edit Flashcard Dialog:**  
 ![Add Flashcard](screenshots/add_flashcard.png)  
