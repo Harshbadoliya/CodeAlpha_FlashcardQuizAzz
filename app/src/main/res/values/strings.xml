@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">FlashcardQuizApp</string>
+    <string name="question_appears_here">Question appears here</string>
+    <string name="add">Add</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="show_answer">Show Answer</string>
+    <string name="answer_appears_here">Answer appears here</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="enter_question">Enter Question</string>
+    <string name="enter_answer">Enter Answer</string>
+</resources>

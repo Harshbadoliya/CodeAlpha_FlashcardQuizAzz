@@ -1,0 +1,21 @@
+# Gradle files
+.gradle/
+build/
+**/build/
+
+# Local configuration
+local.properties
+*.iml
+
+# Logs
+*.log
+
+# Android Studio
+.idea/
+*.iws
+
+# Captures
+captures/
+
+# NDK
+obj/
