@@ -65,7 +65,7 @@ Flashcard Quiz App is designed to enhance learning through interactive flashcard
 6. Repeat for multiple flashcards to build your personal study deck.  
 
 ---
-
+@flashcard app
 ## **Future Improvements**
 - Add **categories or subjects** for flashcards.  
 - Implement **quiz mode** to test users.  
