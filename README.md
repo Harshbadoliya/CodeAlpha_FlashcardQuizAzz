@@ -1,15 +1,11 @@
-# Flashcard Quiz App
+# **Flashcard Quiz App**
 
-A feature-rich Android app to help users study efficiently using digital flashcards. Users can add, edit, delete, and navigate flashcards while reviewing questions and answers in a simple, intuitive interface.
-
----
-
-## **Description**
-Flashcard Quiz App is designed to enhance learning through interactive flashcards. It provides a simple and clean user interface for easy navigation and personalization. Users can create custom flashcards for any subject or topic and efficiently memorize information.
+A feature-rich Android app to help users study efficiently using digital flashcards. Users can add, edit, delete, and navigate flashcards while reviewing questions and answers in a simple, intuitive interface.Flashcard Quiz App is designed to enhance learning through interactive flashcards. It provides a simple and clean user interface for easy navigation and personalization. Users can create custom flashcards for any subject or topic and efficiently memorize information.
 
 ---
 
 ## **Features**
+
 - **Flashcard Display**
   - Question on the front, answer on the back.
   - Reveal answers using a **"Show Answer"** button.
@@ -35,6 +31,7 @@ Flashcard Quiz App is designed to enhance learning through interactive flashcard
 ---
 
 ## **Technology Stack**
+
 - **Programming Language:** Java  
 - **IDE:** Android Studio (Narwhal 4 Feature Drop)  
 - **UI Components:**  
@@ -46,6 +43,7 @@ Flashcard Quiz App is designed to enhance learning through interactive flashcard
 ---
 
 ## **Installation**
+
 1. **Clone the repository:**
     bash git clone https://github.com/arun-1902/CodeAlpha_FlashcardQuizApp.git.
 2. **Open the project in Android Studio**.  
@@ -55,6 +53,7 @@ Flashcard Quiz App is designed to enhance learning through interactive flashcard
 ---
 
 ## **Usage**
+
 1. Open the app.  
 2. **Add flashcards** using the "Add" button.  
 3. **View flashcards:**  
@@ -67,6 +66,7 @@ Flashcard Quiz App is designed to enhance learning through interactive flashcard
 ---
 
 ## **Future Improvements**
+
 - Add **categories or subjects** for flashcards.  
 - Implement **quiz mode** to test users.  
 - Add **cloud synchronization** to store flashcards online.  
